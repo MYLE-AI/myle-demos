@@ -2,7 +2,7 @@
    URL: <page>?shop=<slug>  ->  shops/<slug>.json + types/<type>.json  ->  rendered into #myle-demo-root */
 (function () {
   var CSS = __CSS__;
-  var BASE = (document.currentScript && document.currentScript.src.replace(/[^\/]*$/, "")) || window.MYLE_DEMO_BASE;
+  var BASE = window.MYLE_DEMO_BASE || (document.currentScript && document.currentScript.src.replace(/[^\/]*$/, "")) || "";
   var V = "?v=" + Math.floor(Date.now() / 60000);
   var root = document.getElementById("myle-demo-root");
   if (!root) { root = document.createElement("div"); root.id = "myle-demo-root"; document.body.appendChild(root); }
