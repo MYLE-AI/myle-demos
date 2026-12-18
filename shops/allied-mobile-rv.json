@@ -1,0 +1,109 @@
+{
+ "type": "rv-repair",
+ "slug": "allied-mobile-rv",
+ "name": "Allied Mobile RV Services",
+ "initials": "AM",
+ "city": "Sarasota, FL",
+ "tel": "+19415298095",
+ "phone": "(941) 529-8095",
+ "address": "800 Bell Rd Unit A, Sarasota, FL 34240",
+ "rating": "5.0",
+ "reviews": "3",
+ "h1": "Mobile RV Repair in Sarasota, FL",
+ "tagline": "5.0 Stars on Google. New-Rig Fixes and Warranty Work. We Come to You.",
+ "blurb": "Andy brings mobile RV service to Sarasota and the Gulf Coast. New-rig deficiencies, manufacturer warranty work and repairs for snowbirds and locals.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "3",
+   "Google Reviews"
+  ],
+  [
+   "24/7",
+   "Open 24 Hours"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Andy listens first, works with your RV's manufacturer, and comes back with every part needed.",
+ "services": [
+  [
+   "Manufacturer Warranty Work",
+   "Andy coordinates with the manufacturer for parts and approval.",
+   "exterior"
+  ],
+  [
+   "New RV Deficiencies",
+   "Factory defects on new rigs found and fixed.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ]
+ ],
+ "about": [
+  "Allied Mobile RV Services is Andy's mobile RV business in Sarasota, serving the Gulf Coast from Bradenton to Naples.",
+  "Winter visitors and locals call him professional, knowledgeable and a good communicator."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Brad Williams",
+   "5",
+   "We drove from Ontario to Naples, Florida with our brand new 2024 Alliance 382RK. Naturally we had some deficiencies! Andy the proprietor arrived, listened to our problems, worked with Alliance and returned with all of the necessary parts to correct the deficiencies in a timely manner. Andy was extremely professional and very knowledgeable. We feel so fortunate to have Andy as a contact during our winter stay in Florida for service issues.",
+   ""
+  ],
+  [
+   "Jon York",
+   "5",
+   "Andy is the man. Great tech and a great guy",
+   ""
+  ],
+  [
+   "Wil Colón",
+   "5",
+   "Andy knows his stuff and is a good communicator.",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google · Sarasota, FL",
+ "areas": [
+  "Sarasota, FL",
+  "Bradenton, FL",
+  "Lakewood Ranch, FL",
+  "Osprey, FL",
+  "Nokomis, FL",
+  "Venice, FL",
+  "North Port, FL",
+  "Siesta Key, FL"
+ ],
+ "footer_text": "Mobile RV repair in Sarasota, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

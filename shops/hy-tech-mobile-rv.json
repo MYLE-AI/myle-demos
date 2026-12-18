@@ -1,0 +1,113 @@
+{
+ "type": "rv-repair",
+ "slug": "hy-tech-mobile-rv",
+ "name": "Hy-Tech Mobile RV Services",
+ "initials": "HT",
+ "city": "Okeechobee, FL",
+ "tel": "+18638015238",
+ "phone": "(863) 801-5238",
+ "address": "Okeechobee, FL 34974",
+ "rating": "5.0",
+ "reviews": "3",
+ "h1": "Mobile RV Repair in Okeechobee, FL",
+ "tagline": "5.0 Stars on Google. Certified RV Tech. We Come to You.",
+ "blurb": "A certified RV technician serving Okeechobee and the lake. Repairs, maintenance and RV solar installs, explained so you can prevent the next problem.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "3",
+   "Google Reviews"
+  ],
+  [
+   "Certified",
+   "RV Technician"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "He comes to you, fixes the issue and shows you how to keep it from happening again.",
+ "services": [
+  [
+   "Solar & Electrical",
+   "Rooftop solar installs, batteries and wiring.",
+   "electrical"
+  ],
+  [
+   "Maintenance & Prevention",
+   "Service plus tips to prevent the next breakdown.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "Hy-Tech Mobile RV Services is a certified RV technician's mobile service in Okeechobee.",
+  "Customers say he knows his stuff, keeps prices reasonable and takes time to teach them how to prevent future problems."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Luis Reviews",
+   "5",
+   "Very professional top notch service, knew his stuff, explained the issue and did a great job. Knowledgeable, certified RV tech, would recommend to anyone needing their rv serviced or repaired in the Okeechobee area.",
+   ""
+  ],
+  [
+   "Josh Hollingshead",
+   "5",
+   "Genuinely nice guy. Took the time to not only fix my issue but educate me on how to further prevent it in the future.",
+   ""
+  ],
+  [
+   "Dan",
+   "5",
+   "He made it look simple and his prices are reasonable",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google · Certified RV tech",
+ "areas": [
+  "Okeechobee, FL",
+  "Taylor Creek, FL",
+  "Buckhead Ridge, FL",
+  "Basinger, FL",
+  "Lakeport, FL",
+  "Indiantown, FL",
+  "Fort Drum, FL",
+  "Port St. Lucie, FL"
+ ],
+ "footer_text": "Mobile RV repair in Okeechobee, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "8:00 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

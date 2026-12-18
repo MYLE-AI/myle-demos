@@ -1,0 +1,109 @@
+{
+ "type": "rv-repair",
+ "slug": "rv-mobile-medic",
+ "name": "RV Mobile Medic Inc",
+ "initials": "RM",
+ "city": "Fleming Island, FL",
+ "tel": "+19045772001",
+ "phone": "(904) 577-2001",
+ "address": "Fleming Island, FL 32003",
+ "rating": "5.0",
+ "reviews": "10",
+ "h1": "Mobile RV Repair in Fleming Island, FL",
+ "tagline": "5.0 Stars on Google. Repairs, Body Work and More. We Come to You.",
+ "blurb": "Mobile RV repair and body work around Fleming Island, Orange Park and Jacksonville. Slide-outs, A/C, roofs, fiberglass, paint and interiors.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "10",
+   "Google Reviews"
+  ],
+  [
+   "Body Work",
+   "Collision & Fiberglass"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "The team comes to you, tells you only what you actually need, and gets you road-ready on time.",
+ "services": [
+  [
+   "Roofs & Floors",
+   "Roof and floor repairs done right.",
+   "roof"
+  ],
+  [
+   "Interior & Plumbing",
+   "Interior repairs, plumbing and detailing.",
+   "interior"
+  ],
+  [
+   "Collision, Paint & Decals",
+   "Collision damage, fiberglass, paint and decals repaired.",
+   "exterior"
+  ],
+  [
+   "Slide-Out Repair",
+   "Slide-outs diagnosed and fixed before your trip.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ]
+ ],
+ "about": [
+  "RV Mobile Medic Inc is a mobile RV repair and body shop on wheels based in Fleming Island, serving Clay County and Jacksonville.",
+  "Customers say the team is honest, doesn't push work you don't need, and explains the fix clearly."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "christina hines",
+   "5",
+   "These guys were great! Definitely helped me out and didn't suggest that I needed something I didn't need. They are honest and hard working . Highly recommend for your mobile rv needs",
+   ""
+  ],
+  [
+   "Yusmila Quinones",
+   "5",
+   "The service team at Rv mobile medic inc went above and beyond to fix my slide out and AC before our trip. Honest, knowledgeable, and easy to work with. ... The team diagnosed it quickly, explained the fix clearly, and had me road-ready on time. Highly recommend!",
+   ""
+  ],
+  [
+   "Steven G",
+   "5",
+   "I recently contacted RV Mobile Medic Inc for service on my RV , and I could not be happier with the experience! Their team responded promptly, arrived right on schedule, and demonstrated outstanding professionalism ...",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google · Clay County",
+ "areas": [
+  "Fleming Island, FL",
+  "Orange Park, FL",
+  "Middleburg, FL",
+  "Green Cove Springs, FL",
+  "Jacksonville, FL",
+  "Fruit Cove, FL",
+  "St. Johns, FL",
+  "Keystone Heights, FL"
+ ],
+ "footer_text": "Mobile RV repair in Fleming Island, FL.",
+ "hours": [
+  [
+   "Hours",
+   "Call for current hours"
+  ]
+ ]
+}

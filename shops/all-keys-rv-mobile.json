@@ -1,0 +1,117 @@
+{
+ "type": "rv-repair",
+ "slug": "all-keys-rv-mobile",
+ "name": "All Keys RV Mobile Service and Repair",
+ "initials": "AK",
+ "city": "Marathon, FL",
+ "tel": "+13057315912",
+ "phone": "(305) 731-5912",
+ "address": "Marathon, FL 33050",
+ "rating": "4.6",
+ "reviews": "74",
+ "h1": "Mobile RV Repair in the Florida Keys",
+ "tagline": "4.6 Stars on Google. Serving the Whole Keys. We Come to You.",
+ "blurb": "Mobile RV and trailer repair from Key Largo to Key West, based in Marathon. Bearings, tires, shore power and electrical fixed at your site.",
+ "stats": [
+  [
+   "4.6★",
+   "Google Rating"
+  ],
+  [
+   "74",
+   "Google Reviews"
+  ],
+  [
+   "Keys-Wide",
+   "Key Largo to Key West"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "The team comes to your campground or semi-permanent setup so you never have to break camp.",
+ "services": [
+  [
+   "Shore Power & Electrical",
+   "Shore power, converters and wiring problems found and fixed.",
+   "electrical"
+  ],
+  [
+   "Trailer Repair",
+   "Travel trailers, fifth wheels and toy haulers repaired on site.",
+   "exterior"
+  ],
+  [
+   "Tires & Wheel Bearings",
+   "Bearings replaced and tires changed so you're trip-ready.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ]
+ ],
+ "about": [
+  "All Keys RV Mobile Service and Repair is a Marathon-based mobile RV team serving campgrounds up and down the Florida Keys.",
+  "Customers mention Ray, William and the crew by name for showing up on time, explaining the work and charging fair prices, and Rose helps with paperwork."
+ ],
+ "reviews_intro": "4.6 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Tim Carroll",
+   "5",
+   "Ray was great! Really efficient and did a superb job replacing bearings and getting our tires changed. He came to us so we didn't have to move our semi-permanent RV setup. He got us trip-ready and was very fair about pricing. Will definitely give him a call again if I'm ever back in the Keys and need work done!",
+   ""
+  ],
+  [
+   "Jeff Parrish",
+   "5",
+   "Had William come out today to fix shore power problems. He said he could be out at 1pm and he was actually a little early. Was very professional and super knowledgeable about our RV needs. Very fair pricing!!! Would highly recommend Keys RV Repair Inc. Thanks for the help guys.",
+   ""
+  ],
+  [
+   "Michael Sanders",
+   "5",
+   "Great service, fair price and good communication. Definitely contact if you need some trailer repairs.",
+   ""
+  ]
+ ],
+ "badge": "4.6★ on Google · Florida Keys",
+ "areas": [
+  "Marathon, FL",
+  "Key West, FL",
+  "Big Pine Key, FL",
+  "Islamorada, FL",
+  "Key Largo, FL",
+  "Summerland Key, FL",
+  "Cudjoe Key, FL",
+  "Duck Key, FL"
+ ],
+ "footer_text": "Mobile RV repair in Marathon, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "8:00 AM - 5:00 PM"
+  ],
+  [
+   "Saturday",
+   "8:00 AM - 2:00 PM"
+  ],
+  [
+   "Sunday",
+   "9:00 AM - 5:00 PM"
+  ]
+ ]
+}

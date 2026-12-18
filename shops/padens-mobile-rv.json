@@ -1,0 +1,117 @@
+{
+ "type": "rv-repair",
+ "slug": "padens-mobile-rv",
+ "name": "Paden's Mobile RV Service",
+ "initials": "PM",
+ "city": "Stuart, FL",
+ "tel": "+17728342855",
+ "phone": "(772) 834-2855",
+ "address": "Stuart, FL 34997",
+ "rating": "5.0",
+ "reviews": "9",
+ "h1": "Mobile RV Repair in Stuart, FL",
+ "tagline": "5.0 Stars on Google. Major Repairs On Site. We Come to You.",
+ "blurb": "Mobile RV repair in Stuart and the Treasure Coast. A/C, hydraulic leveling jacks and major on-site repairs for Class A's and trailers.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "9",
+   "Google Reviews"
+  ],
+  [
+   "5.0★",
+   "Every Review"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "He comes to you, explains every part of the problem and fixes it at a reasonable price.",
+ "services": [
+  [
+   "A/C Repair",
+   "A/C units explained, diagnosed and repaired.",
+   "appliance"
+  ],
+  [
+   "Major On-Site Repairs",
+   "Big jobs done where your rig sits.",
+   "exterior"
+  ],
+  [
+   "Hydraulic Leveling Jacks",
+   "Class A leveling jacks serviced and repaired.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ]
+ ],
+ "about": [
+  "Paden's Mobile RV Service is a mobile RV repair business in Stuart, serving Martin County and the Treasure Coast.",
+  "Every one of its Google reviews is five stars, for quick response, thorough work and fair prices."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Carol Lucas",
+   "5",
+   "We were desperately hunting someone who could do a major repair on site. Paden's Mobile Rv Service was a Godsend! Quick response, amazing thorough work, and very reasonable price. I can't say enough about this man and his response to us. I highly recommend him and he will be the first person I call in the future for any of our rv service needs.",
+   ""
+  ],
+  [
+   "Michael Wolfer",
+   "5",
+   "Very good experience with Paden's mobile service. Nice, professional, knowledgeable, prompt service on my 40ft class A. Needed work on my hydraulic levelling jacks and he came thru for me. I would highly recommend his services to anyone.",
+   ""
+  ],
+  [
+   "Mike Little",
+   "5",
+   "I was very pleased with Paden's/Treasure Coast mobile repair service. Great response time, service and personality. He thoroughly explained all aspects of my A/C unit and made the necessary repair.",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google · Stuart, FL",
+ "areas": [
+  "Stuart, FL",
+  "Jensen Beach, FL",
+  "Palm City, FL",
+  "Port St. Lucie, FL",
+  "Hobe Sound, FL",
+  "Indiantown, FL",
+  "Fort Pierce, FL",
+  "Jupiter, FL"
+ ],
+ "footer_text": "Mobile RV repair in Stuart, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "8:00 AM - 6:00 PM"
+  ],
+  [
+   "Saturday",
+   "10:00 AM - 4:00 PM"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ]
+}

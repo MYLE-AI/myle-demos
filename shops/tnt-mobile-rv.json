@@ -1,0 +1,103 @@
+{
+ "type": "rv-repair",
+ "slug": "tnt-mobile-rv",
+ "name": "TNT Mobile RV Repair",
+ "initials": "TN",
+ "city": "Santa Rosa Beach, FL",
+ "tel": "+18506879805",
+ "phone": "(850) 687-9805",
+ "address": "Santa Rosa Beach, FL 32459",
+ "rating": "4.5",
+ "reviews": "78",
+ "h1": "Mobile RV Repair in Santa Rosa Beach, FL",
+ "tagline": "4.5 Stars from 78 Google Reviews. Open 24 Hours. We Come to You.",
+ "blurb": "Eric and Tammy run mobile RV repair along 30A, Destin and Walton County. A/C, generators, stoves and extended-warranty work, often same day.",
+ "stats": [
+  [
+   "4.5★",
+   "Google Rating"
+  ],
+  [
+   "78",
+   "Google Reviews"
+  ],
+  [
+   "24/7",
+   "Open 24 Hours"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Eric and Tammy come to your campsite or beach rental so your vacation stays on track.",
+ "services": [
+  [
+   "Generators & Electrical",
+   "Generators, power and wiring problems repaired on site.",
+   "electrical"
+  ],
+  [
+   "A/C Repair",
+   "Camper A/C fixed fast, even on holiday weekends.",
+   "appliance"
+  ],
+  [
+   "Stoves & Appliances",
+   "Stoves, fridges and water heaters repaired.",
+   "interior"
+  ],
+  [
+   "Extended Warranty Work",
+   "Warranty claims handled for you, start to finish.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "TNT Mobile RV Repair is Eric and Tammy's mobile RV service in Santa Rosa Beach, covering 30A, Destin and the Emerald Coast.",
+  "Customers call them honest, quick and friendly, and say their prices beat what the big RV stores charge for parts alone."
+ ],
+ "reviews_intro": "4.5 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Eric Castro",
+   "5",
+   "Eric and Tammy are awesome! Very honest, knowledgeable, and trustworthy. Also very quick and friendly. I don't encounter many service people like this anymore. Super impressed. Special thanks for getting our camper cool for our vacation.",
+   ""
+  ],
+  [
+   "SCCA Stanford",
+   "5",
+   "Eric and Tammy are amazing! Came out on Memorial Day weekend to fix my AC on the camper. Quickly returned my call, came out same day and had it fixed in no time. Great price too compared to what I was going to pay for just parts at camping world. Will call again!",
+   ""
+  ]
+ ],
+ "badge": "4.5★ on Google · Open 24 hours",
+ "areas": [
+  "Santa Rosa Beach, FL",
+  "Destin, FL",
+  "Miramar Beach, FL",
+  "Freeport, FL",
+  "Inlet Beach, FL",
+  "Niceville, FL",
+  "DeFuniak Springs, FL",
+  "Panama City Beach, FL"
+ ],
+ "footer_text": "Mobile RV repair in Santa Rosa Beach, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

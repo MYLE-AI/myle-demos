@@ -1,0 +1,103 @@
+{
+ "type": "rv-repair",
+ "slug": "johns-mobile-rv-psl",
+ "name": "John's Mobile RV Repair",
+ "initials": "JM",
+ "city": "Port St. Lucie, FL",
+ "tel": "+17724109908",
+ "phone": "(772) 410-9908",
+ "address": "Port St. Lucie, FL 34952",
+ "rating": "4.5",
+ "reviews": "25",
+ "h1": "Mobile RV Repair in Port St. Lucie, FL",
+ "tagline": "4.5 Stars on Google. Open 24 Hours. We Answer the Phone.",
+ "blurb": "John brings mobile RV repair to Port St. Lucie and the Treasure Coast. A/C, electrical, slides, awnings and damage repair, with a callback when others don't answer.",
+ "stats": [
+  [
+   "4.5★",
+   "Google Rating"
+  ],
+  [
+   "25",
+   "Google Reviews"
+  ],
+  [
+   "24/7",
+   "Open 24 Hours"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "John answers, tells you when he can be there and keeps you posted until he arrives.",
+ "services": [
+  [
+   "Generator & Electrical",
+   "Power that won't run off the generator traced and fixed.",
+   "electrical"
+  ],
+  [
+   "A/C Repair",
+   "Dead A/C in the Florida heat fixed fast.",
+   "appliance"
+  ],
+  [
+   "Blowout & Damage Repair",
+   "Tire-blowout and body damage repaired.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "John's Mobile RV Repair is John's mobile RV service based at Port St Lucie RV Resort, covering the Treasure Coast.",
+  "One customer made 10+ calls before John answered. Reviews say he's polite, professional, fair on price and proud of his work."
+ ],
+ "reviews_intro": "4.5 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Kris Burchfield",
+   "5",
+   "WHAT An AWESOME EXPERIENCE! I was in a bind being we live in Florida during the summer and my RV was 97 inside and ac was out. I had previously made 10+ calls looking for help (with few answers and those that did would only commit to calling back.) when John answered. He was not only polite but extremely professional. ... He was in and out in no time and had my ac back on. ... He charged a fair price and was a true professional. I highly recommend and will be using him again. Thank you John!",
+   ""
+  ],
+  [
+   "Cindy Phillips Southard",
+   "5",
+   "We recently used John for repairs after tire blowouts caused significant damage to our toy hauler. He called us back promptly and came out to give us a quote. He also fixed an issue with our electrical because our microwave and a/c wouldn't work off the generator. He was always very pleasant and was knowledgeable about our needs and got the job done quickly. Would definitely use him again for any of our RV needs.",
+   ""
+  ]
+ ],
+ "badge": "4.5★ on Google · Port St. Lucie",
+ "areas": [
+  "Port St. Lucie, FL",
+  "Fort Pierce, FL",
+  "Stuart, FL",
+  "Jensen Beach, FL",
+  "Palm City, FL",
+  "Tradition, FL",
+  "Vero Beach, FL",
+  "Okeechobee, FL"
+ ],
+ "footer_text": "Mobile RV repair in Port St. Lucie, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "type": "rv-repair",
+ "slug": "boucher-mobile-rv",
+ "name": "Boucher Mobile RV Repair",
+ "initials": "BM",
+ "city": "Bradenton, FL",
+ "tel": "+19412982725",
+ "phone": "(941) 298-2725",
+ "address": "Bradenton, FL 34212",
+ "rating": "5.0",
+ "reviews": "333",
+ "h1": "Mobile RV Repair in Bradenton, FL",
+ "tagline": "5.0 Stars from 333 Google Reviews. Open 7 Days. We Come to You.",
+ "blurb": "Casey and Matt bring mobile RV repair to campgrounds, state parks and driveways around Bradenton and Parrish. A/C, propane, electrical and charging problems fixed on site.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "333",
+   "Google Reviews"
+  ],
+  [
+   "7 Days",
+   "6 AM - 10 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Casey and Matt come to your campsite, driveway or storage lot with the tools and parts on the truck.",
+ "services": [
+  [
+   "Charging & Electrical",
+   "Charging systems, converters, batteries and wiring diagnosed fast.",
+   "electrical"
+  ],
+  [
+   "A/C Repair & Replacement",
+   "Rooftop A/C units diagnosed, repaired or swapped out.",
+   "appliance"
+  ],
+  [
+   "Propane & CO Alarms",
+   "Propane leaks and carbon monoxide alarms tracked down and fixed same day.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "Boucher Mobile RV Repair is Casey Boucher's mobile RV service based in Parrish, serving Bradenton, Sarasota and Manatee County.",
+  "With a 5.0 rating across 333 Google reviews, customers keep saying the same things: same-morning response, the right tools on the truck, and polite, professional work."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Allen Parker",
+   "5",
+   "Casey and Matt came out to our camper same morning that I called about a propane/carbon monoxide alarm. They were great and had all the tools and supplies that they needed to fix our propane leak. Great job guys and we will surely recommend you to any other campers here at the State Park that have issues with their campers!! Thanks for a great job!!",
+   ""
+  ],
+  [
+   "Donnie Diamond",
+   "5",
+   "These guys are absolutely amazing! They diagnosed the issues with my charging system and rapidly provided a solution! Totally professional and knowledgeable and very polite! I highly recommend them!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 333 Google reviews",
+ "areas": [
+  "Bradenton, FL",
+  "Parrish, FL",
+  "Palmetto, FL",
+  "Ellenton, FL",
+  "Lakewood Ranch, FL",
+  "Sarasota, FL",
+  "Ruskin, FL",
+  "Myakka City, FL"
+ ],
+ "footer_text": "Mobile RV repair in Bradenton, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "6:00 AM - 10:00 PM"
+  ]
+ ]
+}

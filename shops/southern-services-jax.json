@@ -1,0 +1,109 @@
+{
+ "type": "rv-repair",
+ "slug": "southern-services-jax",
+ "name": "Southern Services Mobile RV Repair",
+ "initials": "SS",
+ "city": "Jacksonville, FL",
+ "tel": "+19042343609",
+ "phone": "(904) 234-3609",
+ "address": "Jacksonville, FL 32254",
+ "rating": "5.0",
+ "reviews": "13",
+ "h1": "Mobile RV Repair in Jacksonville, FL",
+ "tagline": "5.0 Stars on Google. Veteran-Owned. Open 24 Hours.",
+ "blurb": "Veteran-owned mobile RV repair across Jacksonville. Awnings, doors and repairs at a lot less than dealer prices, with time taken to teach new owners.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "13",
+   "Google Reviews"
+  ],
+  [
+   "Veteran",
+   "Owned"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Mr. John squeezes you in, fixes it where you're parked and shows you how things work.",
+ "services": [
+  [
+   "Awnings & Doors",
+   "Bent awning arms straightened, sticky doors fixed.",
+   "exterior"
+  ],
+  [
+   "New Owner Walk-Throughs",
+   "Learn how your RV works while it gets fixed.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ]
+ ],
+ "about": [
+  "Southern Services Mobile RV Repair is John's veteran-owned mobile RV service in Jacksonville.",
+  "Customers say he's honest, fair, far cheaper than the dealer, and patient with new RV owners."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Joseph Edwards",
+   "5",
+   "Highly recommend Southern Services Mobile RV Repair! A sudden storm bent the support arm on my awning, leaving it stuck open. Mr. John went above and beyond to squeeze me into his schedule on a Saturday morning, making sure it was fixed before the afternoon showers rolled in. Not only did he take the bend out and get the awning working perfectly, but he also took the time to fix a troublesome door that wasn't closing right. All of this was done for a very reasonable price. Professional, prompt, and honest. I will definitely call Mr. John again!",
+   ""
+  ],
+  [
+   "Vicki M",
+   "5",
+   "John has been excellent in doing repairs to our RV! And a LOT less expensive than the price we were given at an RV dealer! He even was kind enough to show us how things worked on this RV. ... He is honest and very fair and I highly recommend him. Especially to new RV owners! Thank you John!",
+   ""
+  ],
+  [
+   "Jessica Brogdon",
+   "5",
+   "John provided exceptional and speedy service! He was kind, explained issues to us thoroughly and how to prevent future ones from happening, and his pricing was fair! Top notch!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google · Veteran-owned",
+ "areas": [
+  "Jacksonville, FL",
+  "Orange Park, FL",
+  "Jacksonville Beach, FL",
+  "Baldwin, FL",
+  "Middleburg, FL",
+  "Yulee, FL",
+  "Fernandina Beach, FL",
+  "St. Johns, FL"
+ ],
+ "footer_text": "Mobile RV repair in Jacksonville, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

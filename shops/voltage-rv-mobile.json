@@ -1,0 +1,113 @@
+{
+ "type": "rv-repair",
+ "slug": "voltage-rv-mobile",
+ "name": "Voltage RV Mobile Service",
+ "initials": "VR",
+ "city": "Zephyrhills, FL",
+ "tel": "+17272885603",
+ "phone": "(727) 288-5603",
+ "address": "Zephyrhills, FL 33541",
+ "rating": "4.5",
+ "reviews": "30",
+ "h1": "Mobile RV Repair in Zephyrhills, FL",
+ "tagline": "4.5 Stars on Google. Honest Work. We Come to You.",
+ "blurb": "Hector brings honest mobile RV repair to Zephyrhills, Wesley Chapel and East Pasco. Roof leaks, plumbing leaks, fridges and electrical handled where you're parked.",
+ "stats": [
+  [
+   "4.5★",
+   "Google Rating"
+  ],
+  [
+   "30",
+   "Google Reviews"
+  ],
+  [
+   "Photos",
+   "Shows You the Problem"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Hector comes to you and shows you photos of exactly what he found before he fixes it.",
+ "services": [
+  [
+   "Roof Leaks & Sealing",
+   "Roof leaks found and every seam sealed like new.",
+   "roof"
+  ],
+  [
+   "Fridge Repair",
+   "RV refrigerators diagnosed and repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing Leaks",
+   "Leaks under the rig traced and fixed, with photos of the problem.",
+   "interior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Voltage RV Mobile Service is Hector's mobile RV repair business in Zephyrhills, serving East Pasco and the surrounding area.",
+  "Customers trust him because he takes his time, shows them pictures of the problem and treats people with respect."
+ ],
+ "reviews_intro": "4.5 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Krystal Tellado",
+   "5",
+   "Hector is amazing at what he does! He is knowledgeable, professional, honest, and truly cares about his customers. It's hard to find someone who takes pride in their work and treats people with respect. He goes above and beyond to make sure everything is done right. ... I highly recommend Voltage Rv to anyone looking for reliable RV service!",
+   ""
+  ],
+  [
+   "Angelies Rios",
+   "5",
+   "I noticed water leaking from underneath my RV and was worried it could turn into a bigger problem. Hector came out and took his time finding where the leak was coming from. Since I couldn't crawl underneath the RV myself, he even showed me pictures of exactly where the leak was. He fixed it and made sure everything was good before he left. ...",
+   ""
+  ],
+  [
+   "Sophia Mejia",
+   "5",
+   "I had an issue with water roof leaks on my RV and I called Hector from Voltage RV Mobile Service. He came out quickly within the hour, diagnosed the problem, and sealed all the areas like new. He was professional, knowledgeable, and did an excellent job. I highly recommend Hector.",
+   ""
+  ]
+ ],
+ "badge": "4.5★ on Google · Zephyrhills, FL",
+ "areas": [
+  "Zephyrhills, FL",
+  "Wesley Chapel, FL",
+  "Dade City, FL",
+  "San Antonio, FL",
+  "Land O' Lakes, FL",
+  "Plant City, FL",
+  "Thonotosassa, FL",
+  "Lutz, FL"
+ ],
+ "footer_text": "Mobile RV repair in Zephyrhills, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "8:00 AM - 6:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

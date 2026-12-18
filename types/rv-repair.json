@@ -1,0 +1,73 @@
+{
+ "label": "Mobile RV repair",
+ "logo_sub": "Mobile RV Repair",
+ "video": "https://files.leadconnectorhq.com/file/6b1c39c1384e4dfaed1cc205/rv-hero-no-logo-v2-demo-site.mp4",
+ "video_alt": "Travel trailer parked outside an RV repair workshop at sunset",
+ "services_title": "Mobile RV Repair Services",
+ "how_intro": "Simple and straightforward, without towing your rig anywhere.",
+ "contact_text": "Call and tell us what's going on with your RV. We'll come to you and get it handled.",
+ "areas_note": "Mobile service across the area. Call to confirm your location.",
+ "cta": "Book a Free Estimate",
+ "team_alt": "RV technicians inspecting a travel trailer",
+ "theme": {},
+ "images": {
+  "roof": "https://vibe.filesafe.space/1797010490670926940/assets/f91291be-7c03-4a78-9e9b-c923a2afc2cd.png",
+  "appliance": "https://vibe.filesafe.space/1797010490670926940/assets/01aa01af-ee5c-4254-a5f7-2ec3dff6d867.png",
+  "interior": "https://vibe.filesafe.space/1797010490670926940/assets/3bc583a8-437b-42be-bafa-74bb7ea64329.png",
+  "electrical": "https://vibe.filesafe.space/1797010490670926940/assets/fa18c83a-c349-4fd2-a70c-271c9802feb1.png",
+  "exterior": "https://vibe.filesafe.space/1797010490670926940/assets/8eccd7a2-7983-47d4-b8d8-d648fb3931d8.png",
+  "floor": "https://vibe.filesafe.space/1797010490670926940/assets/3d669876-30d4-4152-af4f-90c6fef1679a.png",
+  "team": "https://vibe.filesafe.space/1797010490670926940/assets/9084db7a-8e52-4003-ba81-6451876a3de4.png",
+  "poster": "https://vibe.filesafe.space/1797010490670926940/assets/e9473b46-e5e4-421f-a081-24c1cff6d1c6.png",
+  "roof_before": "https://vibe.filesafe.space/1797010490670926940/assets/96796a4c-f5ac-4d6f-8627-d99286deb293.png",
+  "roof_after": "https://vibe.filesafe.space/1797010490670926940/assets/b3176bea-03a0-4e44-b217-e8be2db247a0.png"
+ },
+ "ba": [
+  [
+   "Interior Restoration",
+   "floor",
+   "interior"
+  ],
+  [
+   "Roof Reseal & Repair",
+   "roof_before",
+   "roof_after"
+  ],
+  [
+   "Roof Maintenance",
+   "roof_before",
+   "roof_after"
+  ],
+  [
+   "Full Restoration",
+   "floor",
+   "interior"
+  ]
+ ],
+ "steps": [
+  [
+   "Initial Consultation",
+   "Tell us what's going on with your RV, your goals and your timeline."
+  ],
+  [
+   "Inspection & Diagnosis",
+   "We inspect the affected systems and find the real cause before any work begins."
+  ],
+  [
+   "Honest Estimate",
+   "You get a clear, fair estimate up front. No surprises on the invoice."
+  ],
+  [
+   "Expert Repair",
+   "We handle the repair with attention to detail, using quality parts and proven methods."
+  ],
+  [
+   "Progress Updates",
+   "We keep you in the loop so you always know what's happening next."
+  ],
+  [
+   "Final Walkthrough",
+   "We go over the finished work together to make sure everything is right."
+  ]
+ ]
+}
