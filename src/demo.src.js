@@ -2,6 +2,7 @@
    URL: <page>?shop=<slug>  ->  shops/<slug>.json + types/<type>.json  ->  rendered into #myle-demo-root */
 (function () {
   var CSS = __CSS__;
+  var TYPES = __TYPES__;
   var BASE = window.MYLE_DEMO_BASE || (document.currentScript && document.currentScript.src.replace(/[^\/]*$/, "")) || "";
   var V = "?v=" + Math.floor(Date.now() / 60000);
   var root = document.getElementById("myle-demo-root");
@@ -125,8 +126,9 @@
   var slug = slugFromUrl();
   if (!slug) { msg("Demo website"); return; }
   root.innerHTML = '<div style="min-height:100vh;background:#1c1a2b"></div>';
-  getJSON("shops/" + slug + ".json").then(function (s) {
-    return getJSON("types/" + (s.type || "rv-repair") + ".json").then(function (t) {
+  (window.MYLE_SHOP || getJSON("shops/" + slug + ".json")).then(function (s) {
+    var tn = s.type || "rv-repair";
+    return (TYPES[tn] ? Promise.resolve(TYPES[tn]) : getJSON("types/" + tn + ".json")).then(function (t) {
       document.title = s.name;
       var d = show(render(s, t), Object.assign({}, t.theme, s.theme));
       wire(d);

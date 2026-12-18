@@ -21,7 +21,7 @@ def scope_css(css, root="#myle-demo"):
     return "".join(out)
 def build():
     css = scope_css((R / "src/tw.css").read_text())
-    js = (R / "src/demo.src.js").read_text().replace("__CSS__", json.dumps(css))
+    js = (R / "src/demo.src.js").read_text().replace("__CSS__", json.dumps(css)).replace("__TYPES__", json.dumps({f.stem: json.load(open(f)) for f in sorted((R / "types").glob("*.json"))}, ensure_ascii=False))
     (R / "demo.js").write_text(js); print("demo.js", len(js))
 def imp(paths, typ="rv-repair"):
     t = json.load(open(R / f"types/{typ}.json"))
