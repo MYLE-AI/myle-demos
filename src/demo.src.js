@@ -3,6 +3,7 @@
 (function () {
   var CSS = __CSS__;
   var TYPES = __TYPES__;
+  for (var tk in TYPES) { var im = TYPES[tk].images || {}; if (im.poster) new Image().src = im.poster; if (im.hero) new Image().src = im.hero; }
   var BASE = window.MYLE_DEMO_BASE || (document.currentScript && document.currentScript.src.replace(/[^\/]*$/, "")) || "";
   var V = "?v=" + Math.floor(Date.now() / 60000);
   var root = document.getElementById("myle-demo-root");
