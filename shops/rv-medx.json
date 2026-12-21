@@ -1,0 +1,103 @@
+{
+ "type": "rv-repair",
+ "slug": "rv-medx",
+ "name": "RV Medx",
+ "initials": "MX",
+ "city": "Lake City, FL",
+ "tel": "+13863608856",
+ "phone": "(386) 360-8856",
+ "address": "Lake City, FL 32055",
+ "rating": "5.0",
+ "reviews": "16",
+ "h1": "Mobile RV Repair in Lake City, FL",
+ "tagline": "5.0 Stars from 16 Google Reviews. Open 24 Hours. We Come to You.",
+ "blurb": "Brian brings mobile RV repair to Lake City and North Central Florida, day or night. Propane alarms, after-hours calls and next-morning fixes.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "16",
+   "Google Reviews"
+  ],
+  [
+   "24/7",
+   "Open 24 Hours"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Brian answers after hours, shows up fast and gets you back on your way the same day.",
+ "services": [
+  [
+   "Propane & Alarms",
+   "Propane alarms and leaks tracked down and fixed, even after hours.",
+   "interior"
+  ],
+  [
+   "After-Hours Calls",
+   "Called on a Saturday night? He's there the next morning.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "RV Medx is Brian's mobile RV repair service in Lake City, open 24 hours across Columbia County and North Central Florida.",
+  "Customers say he's responsive, fair on after-hours rates and does the work like he says he will."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Bill Jones",
+   "5",
+   "Brain came to me on 5/27/26. Had a propane alarm going off. This was in a RV he was here in 30 min. Spent 1 1/2 hours here fixed it at a great rate for after hours  will not call anyone but him. Thanks Brian we need more people like you. Bill Jones",
+   ""
+  ],
+  [
+   "Maureen Norman",
+   "5",
+   "Brian was great very responsive. Called Saturday night he was there the next morning and we were on our way later that day! I would very much trust him to do all my RV work!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google · Open 24 hours",
+ "areas": [
+  "Lake City, FL",
+  "Live Oak, FL",
+  "High Springs, FL",
+  "Fort White, FL",
+  "White Springs, FL",
+  "Lulu, FL",
+  "Wellborn, FL",
+  "Olustee, FL"
+ ],
+ "footer_text": "Mobile RV repair in Lake City, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "type": "rv-repair",
+ "slug": "rc1-mobile-rv",
+ "name": "RC1 Mobile RV Services",
+ "initials": "RC",
+ "city": "Mims, FL",
+ "tel": "+13216261700",
+ "phone": "(321) 626-1700",
+ "address": "Mims, FL 32754",
+ "rating": "4.9",
+ "reviews": "20",
+ "h1": "Mobile RV Repair in Mims, FL",
+ "tagline": "4.9 Stars from 20 Google Reviews. Honest and Punctual. We Come to You.",
+ "blurb": "Robert brings mobile RV repair to Mims, Titusville and North Brevard. A/C diagnostics, tanks and plumbing fixed, often within 12 hours.",
+ "stats": [
+  [
+   "4.9★",
+   "Google Rating"
+  ],
+  [
+   "20",
+   "Google Reviews"
+  ],
+  [
+   "5 Days",
+   "From 6 AM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Robert comes out fast, fixes it and shares tips to prevent the next problem.",
+ "services": [
+  [
+   "A/C Diagnostics & Repair",
+   "5th wheel and camper A/C units diagnosed and repaired.",
+   "appliance"
+  ],
+  [
+   "Tanks & Plumbing",
+   "Black tank and plumbing problems solved on site.",
+   "interior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "RC1 Mobile RV Services is Robert's mobile RV repair business in Mims, covering North Brevard and the Space Coast.",
+  "Customers say he's honest, fair, punctual and actually follows through when other companies go quiet."
+ ],
+ "reviews_intro": "4.9 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Casie Mason",
+   "5",
+   "Robert saved the day for me- I called another company to diagnose our 5th wheel camper AC issue they showed up and when it came time to order parts to repair----CRICKETS! I called Robert and he quickly came out, diagnosed and repaired our units. What started out as a 3-week long issue was completed in a matter of time thanks to Robert. Excellent communication, highly recommend him!",
+   ""
+  ],
+  [
+   "Erin Paige",
+   "5",
+   "Robert was amazing to come out and help us with our black tank. Very knowledgeable & shared some really great tips! He's an honest & fair man. Definitely would recommend to everyone I know! Thank you Robert for helping us out & coming out to us in less than 12 hours. We truly appreciate you",
+   ""
+  ]
+ ],
+ "badge": "4.9★ from 20 Google reviews",
+ "areas": [
+  "Mims, FL",
+  "Titusville, FL",
+  "Port St. John, FL",
+  "Cocoa, FL",
+  "Merritt Island, FL",
+  "Scottsmoor, FL",
+  "Rockledge, FL",
+  "Cape Canaveral, FL"
+ ],
+ "footer_text": "Mobile RV repair in Mims, FL.",
+ "hours": [
+  [
+   "Mon - Wed",
+   "6:00 AM - 6:00 PM"
+  ],
+  [
+   "Thu - Fri",
+   "Closed"
+  ],
+  [
+   "Saturday",
+   "6:00 AM - 3:00 PM"
+  ],
+  [
+   "Sunday",
+   "6:00 AM - 6:00 PM"
+  ]
+ ]
+}

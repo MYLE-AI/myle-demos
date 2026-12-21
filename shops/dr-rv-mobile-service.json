@@ -1,0 +1,113 @@
+{
+ "type": "rv-repair",
+ "slug": "dr-rv-mobile-service",
+ "name": "Dr. RV Mobile Service",
+ "initials": "DR",
+ "city": "Ocala, FL",
+ "tel": "+13528045518",
+ "phone": "(352) 804-5518",
+ "address": "Ocala, FL 34476",
+ "rating": "4.6",
+ "reviews": "45",
+ "h1": "Mobile RV Repair in Ocala, FL",
+ "tagline": "4.6 Stars from 45 Google Reviews. Reasonable Prices. We Come to You.",
+ "blurb": "David and Sharon bring mobile RV repair to Ocala and Marion County. Diagnostics, slide toppers, water heaters and more, done right.",
+ "stats": [
+  [
+   "4.6★",
+   "Google Rating"
+  ],
+  [
+   "45",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "9 AM - 6 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "David and Sharon come to you, go the extra mile and keep prices reasonable.",
+ "services": [
+  [
+   "Diagnostics",
+   "Problems tracked down before any parts get ordered.",
+   "electrical"
+  ],
+  [
+   "Water Heaters & Appliances",
+   "Water heaters replaced and installed, appliances repaired.",
+   "appliance"
+  ],
+  [
+   "Slide Toppers & Awnings",
+   "Slide toppers and awnings replaced and installed.",
+   "exterior"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Dr. RV Mobile Service is David and Sharon's mobile RV repair business in Ocala, serving Marion County.",
+  "Customers say they are dependable, reliable and nicely priced, and they keep coming back."
+ ],
+ "reviews_intro": "4.6 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Susan Anderson",
+   "5",
+   "Highly recommend David & Sharon for any and ALL RV needs.  Excellent service and very reasonable prices.  We have utilized them for diagnostics, replacing our slide toppers, replacing and installing a new hot water heater and whatever else may come along.  Dependable and reliable for sure!",
+   ""
+  ],
+  [
+   "Kim Mccraney",
+   "5",
+   "David and Sharon are wonderful to work with, and the work is great quality. Have used them several times and they go the extra mile every time. They are reliable, professional and nicely priced. Just a pleasure all the way around. We will continue to use them for our mobile RV needs!",
+   ""
+  ],
+  [
+   "Michael Hancock",
+   "5",
+   "I am more than thrilled to give Dr. RV Mobile Service a 5-Star review.  They know how to take care of customer's needs, extremely professional, and reasonably priced.  If you need help with any RV service needs, reach out to this incredible team.",
+   ""
+  ]
+ ],
+ "badge": "4.6★ from 45 Google reviews",
+ "areas": [
+  "Ocala, FL",
+  "Belleview, FL",
+  "Summerfield, FL",
+  "Dunnellon, FL",
+  "Silver Springs, FL",
+  "Reddick, FL",
+  "The Villages, FL",
+  "Citra, FL"
+ ],
+ "footer_text": "Mobile RV repair in Ocala, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "9:00 AM - 6:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

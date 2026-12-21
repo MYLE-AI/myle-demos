@@ -1,0 +1,109 @@
+{
+ "type": "rv-repair",
+ "slug": "my-rv-repair-guy",
+ "name": "My RV Repair Guy",
+ "initials": "MR",
+ "city": "Palmetto, FL",
+ "tel": "+18088962434",
+ "phone": "(808) 896-2434",
+ "address": "Palmetto, FL 34221",
+ "rating": "4.9",
+ "reviews": "97",
+ "h1": "Mobile RV Repair in Palmetto, FL",
+ "tagline": "4.9 Stars from 97 Google Reviews. Open 7 Days. We Come to You.",
+ "blurb": "Dennis brings mobile RV repair to Palmetto, Bradenton and Manatee County. Aqua-Hot service, refrigerators and repairs done neatly at your site.",
+ "stats": [
+  [
+   "4.9★",
+   "Google Rating"
+  ],
+  [
+   "97",
+   "Google Reviews"
+  ],
+  [
+   "7 Days",
+   "9 AM - 5 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Dennis helps diagnose on the phone first, shows up on time and cleans up as he works.",
+ "services": [
+  [
+   "Refrigerators & Appliances",
+   "Dead fridges and freezers diagnosed, sourced and fitted.",
+   "appliance"
+  ],
+  [
+   "Aqua-Hot Service",
+   "Aqua-Hot systems serviced by a tech trained on them.",
+   "interior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "My RV Repair Guy is Dennis's mobile RV service based in Palmetto, covering Manatee and Sarasota counties.",
+  "With 97 Google reviews and a 4.9 rating, customers say he's on time, easy to talk to and cleans up every mess."
+ ],
+ "reviews_intro": "4.9 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Chris Branson",
+   "5",
+   "Dennis was exceptional! He came over to help us with a dead refrigerator/freezer. He spent time on the phone helping to diagnose the problem first. Then he purchased the replacement and spent nearly the whole day getting it to fit our RV. His expertise and work ethic are incredible. I highly recommend Dennis for your RV needs.",
+   ""
+  ],
+  [
+   "Michael sweeten",
+   "5",
+   "Dennis was on time and very easy to talk with. He was able to take care of our needs. As Dennis works he cleans up any mess as he it happens, which is very refreshing. We would happily  recommend My RV Repair Guy time and time again.",
+   ""
+  ],
+  [
+   "John Tsakiri",
+   "5",
+   "Had my aqua hot serviced by MY RV REPAIR GUY, Dennis was fantastic very knowledgeable about aqua hot. I hung out to watch and learn a few things and discussed the workings of the system. He's a trained service repair from aqua hot. Would do business again.",
+   ""
+  ]
+ ],
+ "badge": "4.9★ from 97 Google reviews",
+ "areas": [
+  "Palmetto, FL",
+  "Bradenton, FL",
+  "Ellenton, FL",
+  "Parrish, FL",
+  "Sarasota, FL",
+  "Lakewood Ranch, FL",
+  "Ruskin, FL",
+  "Anna Maria, FL"
+ ],
+ "footer_text": "Mobile RV repair in Palmetto, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "9:00 AM - 5:00 PM"
+  ]
+ ]
+}

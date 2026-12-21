@@ -1,0 +1,113 @@
+{
+ "type": "rv-repair",
+ "slug": "garys-rv-service",
+ "name": "Gary's RV Service",
+ "initials": "GR",
+ "city": "Port Charlotte, FL",
+ "tel": "+19412702609",
+ "phone": "(941) 270-2609",
+ "address": "Port Charlotte, FL 33981",
+ "rating": "4.6",
+ "reviews": "29",
+ "h1": "Mobile RV Repair in Port Charlotte, FL",
+ "tagline": "4.6 Stars from 29 Google Reviews. Fair Pricing. We Come to You.",
+ "blurb": "Gary's RV Service brings mobile RV repair to Port Charlotte, Englewood and Charlotte County. Slides, water heaters and repairs done right at your home.",
+ "stats": [
+  [
+   "4.6★",
+   "Google Rating"
+  ],
+  [
+   "29",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "9 AM - 5 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Gary's techs come to your home, double-check the work and walk you through simple fixes by phone.",
+ "services": [
+  [
+   "Water Heaters & Appliances",
+   "Water heater problems solved, sometimes with a quick reset by phone.",
+   "appliance"
+  ],
+  [
+   "Slide-Out Repair",
+   "Major slide problems diagnosed and fixed properly at your home.",
+   "exterior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Gary's RV Service is a mobile RV repair business in Port Charlotte, covering Charlotte County and the Englewood area.",
+  "Customers say the pricing is more than fair and the techs are courteous, professional and thorough."
+ ],
+ "reviews_intro": "4.6 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "jack bogardus",
+   "5",
+   "After having negative experiences with mobile rv sevices I tried Gary's. Had a major slide problem and Dan & his helper came to my home diagnosed and fixed the slide properly. Pricing was more than fair.",
+   ""
+  ],
+  [
+   "Art Bodenheimer",
+   "5",
+   "Gary's has worked on my RV numerous times and they have always been great with service and price. Today I had a water heater problem. They walked me through a reset procedure and took care quickly. This is a great company that does professional work.",
+   ""
+  ],
+  [
+   "Dennis Keicher",
+   "5",
+   "Very quick service, courteous, professional, made sure the job was done properly double checking all aspects.  Jay is an excellent personable professional! I highly recommend Gary's,  make sure to ask for Jay as your repair tech and you can't go wrong!",
+   ""
+  ]
+ ],
+ "badge": "4.6★ from 29 Google reviews",
+ "areas": [
+  "Port Charlotte, FL",
+  "Englewood, FL",
+  "Punta Gorda, FL",
+  "North Port, FL",
+  "Rotonda West, FL",
+  "Venice, FL",
+  "Placida, FL",
+  "Boca Grande, FL"
+ ],
+ "footer_text": "Mobile RV repair in Port Charlotte, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "9:00 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

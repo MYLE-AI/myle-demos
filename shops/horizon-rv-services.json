@@ -1,0 +1,109 @@
+{
+ "type": "rv-repair",
+ "slug": "horizon-rv-services",
+ "name": "Horizon RV Services",
+ "initials": "HR",
+ "city": "LaBelle, FL",
+ "tel": "+12394600217",
+ "phone": "(239) 460-0217",
+ "address": "Serving Southwest Florida",
+ "rating": "5.0",
+ "reviews": "45",
+ "h1": "Mobile RV Repair in Southwest Florida",
+ "tagline": "5.0 Stars from 45 Google Reviews. Open 7 Days. We Come to You.",
+ "blurb": "Tony and the Horizon team bring mobile RV repair to LaBelle and Southwest Florida, seven days a week. Honest, prompt and reasonably priced.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "45",
+   "Google Reviews"
+  ],
+  [
+   "7 Days",
+   "7 AM - 7 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Horizon comes to you, doesn't drag out the clock and answers every question about your camper.",
+ "services": [
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Horizon RV Services is a mobile RV repair business serving LaBelle and Southwest Florida, open seven days a week.",
+  "With a perfect 5.0 rating across 45 Google reviews, customers call them honest, prompt and respectful of your time."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Dianne Vita",
+   "5",
+   "HONEST. Reasonable AND PROMPT. I highly recommend. Hard to find this kind of workmanship anymore. Tony is great. So is Megan on the phone. Thank You",
+   ""
+  ],
+  [
+   "Dashawn Reid",
+   "5",
+   "I highly recommend this company to do any and all work on your RV. I won’t use anyone else. They are going to redo everything on my RV. They came here didn’t waste time, didn’t drag out the clock, figured everything out, It was very respectful. I rate this 10 out of 10. I won’t use any other company.",
+   ""
+  ],
+  [
+   "Deborah Tirey",
+   "5",
+   "A very good company to do business with, not only did the service man do the repairs needed , any question I ask about my camper, he was glad to help me out. Above and beyond great service.",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 45 Google reviews",
+ "areas": [
+  "LaBelle, FL",
+  "Fort Myers, FL",
+  "Lehigh Acres, FL",
+  "Clewiston, FL",
+  "Immokalee, FL",
+  "Cape Coral, FL",
+  "Naples, FL",
+  "Port Charlotte, FL"
+ ],
+ "footer_text": "Mobile RV repair in LaBelle, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "7:00 AM - 7:00 PM"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "type": "rv-repair",
+ "slug": "adams-rv-mobile",
+ "name": "Adam's RV Mobile Service",
+ "initials": "AD",
+ "city": "Crystal River, FL",
+ "tel": "+13305593335",
+ "phone": "(330) 559-3335",
+ "address": "Crystal River, FL 34428",
+ "rating": "5.0",
+ "reviews": "27",
+ "h1": "Mobile RV Repair in Crystal River, FL",
+ "tagline": "5.0 Stars from 27 Google Reviews. Open 7 Days. We Come to You.",
+ "blurb": "Adam brings mobile RV repair to Crystal River and Citrus County, seven days a week. Diagnostics, tire damage and repairs at better prices than the dealers.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "27",
+   "Google Reviews"
+  ],
+  [
+   "7 Days",
+   "8 AM - 6 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Adam comes to your house, finds the problem fast and won't leave until it's done.",
+ "services": [
+  [
+   "Diagnostics",
+   "Problems diagnosed within minutes and fixed on the spot.",
+   "electrical"
+  ],
+  [
+   "Underbelly & Tire Damage",
+   "J-wrap and underbelly damage after a blowout repaired at your home.",
+   "exterior"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Adam's RV Mobile Service is Adam's mobile RV repair business in Crystal River, open seven days a week across Citrus County.",
+  "With a perfect 5.0 rating, customers say he's courteous, determined and priced better than the RV dealers."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Omar Rodriguez",
+   "5",
+   "Adam is amazing! He has the best prices compared to RV dealers. Came to my house and repaired the J wrap on my RV after a couple of flat tires. Sharp young man and very responsible. Highly recommend.",
+   ""
+  ],
+  [
+   "George Nash",
+   "5",
+   "Mr. Adam is really good. Within just a few minutes of being here, he had my problem. Diagnosed and fixed. Now he's fixing a couple of other things . Very nice courteous. Knows what he's doing. And determined to get it done. I would recommend Mr Adam for the job.",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 27 Google reviews",
+ "areas": [
+  "Crystal River, FL",
+  "Homosassa, FL",
+  "Inverness, FL",
+  "Beverly Hills, FL",
+  "Lecanto, FL",
+  "Dunnellon, FL",
+  "Hernando, FL",
+  "Inglis, FL"
+ ],
+ "footer_text": "Mobile RV repair in Crystal River, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "8:00 AM - 6:00 PM"
+  ]
+ ]
+}
