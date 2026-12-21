@@ -1,0 +1,108 @@
+{
+ "type": "rv-repair",
+ "logo_sub": "RV Repair",
+ "slug": "rv-garage-brevard",
+ "name": "RV Garage",
+ "initials": "RG",
+ "city": "Brevard County, FL",
+ "tel": "+13214441719",
+ "phone": "(321) 444-1719",
+ "address": "Serving the Space Coast",
+ "rating": "5.0",
+ "reviews": "13",
+ "h1": "RV Repair on the Space Coast",
+ "tagline": "5.0 Stars from 13 Google Reviews. Family Owned. Onsite Service Available.",
+ "blurb": "Erick and his family handle RV repair on the Space Coast, in the shop or onsite. Bearings, brakes and whatever else your rig needs, at a reasonable price.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "13",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "9 AM - 5 PM"
+  ],
+  [
+   "Onsite",
+   "Or In Shop"
+  ]
+ ],
+ "services_intro": "Erick's family follows up after every job to make sure everything worked out.",
+ "services": [
+  [
+   "Full RV Repair",
+   "Years of repairs for campers, vans and fifth wheels.",
+   "electrical"
+  ],
+  [
+   "Bearings & Brakes",
+   "Wheel bearings repacked and brakes inspected, even onsite after a flood.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "RV Garage is Erick's family-run RV repair business on the Space Coast.",
+  "Customers have trusted Erick for years and call him kind, completely trustworthy and never one to give up on a problem."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Dan Lee-Odinson",
+   "5",
+   "Erick does excellent work, was able to come out onsite to repack the bearings on my fifth wheel after the flooding in the timeframe I needed, inspected the brakes, at a reasonable price. I highly recommend, I'll definitely call him again when I'm in the area needing RV repair!",
+   ""
+  ],
+  [
+   "Suzanne Gero",
+   "5",
+   "I have gone to Erick for RV repair for years.  He is the kindest man and has the best family. They would bend over backwards to help!  They even follow up with true concern that all had worked out well.  10/10.  Completely trustworthy! My Adventure Wagon runs great because of the expertise of this repair shop!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 13 Google reviews",
+ "areas": [
+  "Cocoa, FL",
+  "Rockledge, FL",
+  "Merritt Island, FL",
+  "Titusville, FL",
+  "Melbourne, FL",
+  "Palm Bay, FL",
+  "Cocoa Beach, FL",
+  "Viera, FL"
+ ],
+ "footer_text": "Mobile RV repair in Brevard County, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "9:00 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

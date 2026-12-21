@@ -1,0 +1,108 @@
+{
+ "type": "rv-repair",
+ "logo_sub": "Mobile Auto & RV Repair",
+ "slug": "chris-and-sons-mobile",
+ "name": "Chris & Sons Mobile Auto & RV Repair",
+ "initials": "CS",
+ "city": "Polk County, FL",
+ "tel": "+18633561613",
+ "phone": "(863) 356-1613",
+ "address": "Serving Polk County",
+ "rating": "5.0",
+ "reviews": "6",
+ "h1": "Mobile Auto & RV Repair in Central Florida",
+ "tagline": "5.0 Stars on Google. Honest Work, Guaranteed. We Come to You.",
+ "blurb": "Chris and his crew bring mobile RV and auto repair to Polk County. Blowout damage, cosmetic repairs and vehicle fixes at your site, with a guarantee on the work.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "6",
+   "Google Reviews"
+  ],
+  [
+   "5 Days",
+   "Incl. Weekends"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Chris writes the estimate, walks you through every step, then the whole crew comes back to finish it fast.",
+ "services": [
+  [
+   "Auto & Truck Repair",
+   "Your car, truck and RV fixed in the same visit.",
+   "electrical"
+  ],
+  [
+   "Blowout & Cosmetic Damage",
+   "Tire blowout and body damage repaired without weeks in a shop.",
+   "exterior"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Chris & Sons Mobile Auto & RV Repair is Chris's family-run mobile repair business in Polk County.",
+  "Customers call Chris dependable and honest, and he guarantees his work."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Jenn Runyan",
+   "5",
+   "We had some cosmetic damage & then some from a blown tire. We were by a big repair shop that it would cost 3x as much + they needed our rig for at least 3 weeks. We're full time - that doesn't work. Chris came over, wrote the estimate & walked us through every step. Once all the parts were in the entire crew came & fixed it quickly. We're so happy!",
+   ""
+  ],
+  [
+   "Kathryn Quinn",
+   "5",
+   "Chris has worked on all of my vehicles and always does an excellent job.  He is dependable and honest and offers a guarantee on his work.  I HIGHLY recommend Chris & Sons Mobile Auto & RV Repair for all of your vehicle and RV service needs!!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google",
+ "areas": [
+  "Lakeland, FL",
+  "Winter Haven, FL",
+  "Haines City, FL",
+  "Davenport, FL",
+  "Auburndale, FL",
+  "Bartow, FL",
+  "Kissimmee, FL",
+  "Lake Wales, FL"
+ ],
+ "footer_text": "Mobile RV repair in Polk County, FL.",
+ "hours": [
+  [
+   "Sat - Wed",
+   "9:00 AM - 5:00 PM"
+  ],
+  [
+   "Thu - Fri",
+   "Closed"
+  ]
+ ]
+}

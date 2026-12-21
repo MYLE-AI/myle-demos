@@ -1,0 +1,107 @@
+{
+ "type": "rv-repair",
+ "slug": "salty-crab-mobile-rv",
+ "name": "Salty Crab Mobile RV Repair",
+ "initials": "SC",
+ "city": "Milton, FL",
+ "tel": "+18509028188",
+ "phone": "(850) 902-8188",
+ "address": "Serving Northwest Florida",
+ "rating": "5.0",
+ "reviews": "3",
+ "h1": "Mobile RV Repair in Northwest Florida",
+ "tagline": "5.0 Stars on Google. Parts Found Locally. We Come to You.",
+ "blurb": "Salty Crab brings mobile RV repair to Santa Rosa County and the Emerald Coast. A/C and everyday repairs, explained clearly and fixed fast.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "3",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "9 AM - 5 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Salty Crab will drive to you, explain the problem clearly and find parts locally to get you fixed quickly.",
+ "services": [
+  [
+   "A/C Repair",
+   "RV air conditioners diagnosed and repaired.",
+   "appliance"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Salty Crab Mobile RV Repair is a newer mobile RV service in the Milton area, covering Santa Rosa and Okaloosa counties.",
+  "Every Google review so far is 5 stars, for friendly service and clear communication."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Jeff J",
+   "5",
+   "The technician was very friendly and explained the issue very well. He was able to find the part locally and had us fixed quickly.",
+   ""
+  ],
+  [
+   "Larry Green Jr",
+   "5",
+   "Salty crab was willing to drive well over an hour to address our ac issue; however, we found another mobile rv provider at home as we were heading home soon. Professional and communicated well with a call back. Thank you!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ on Google",
+ "areas": [
+  "Milton, FL",
+  "Pace, FL",
+  "Navarre, FL",
+  "Crestview, FL",
+  "Pensacola, FL",
+  "Gulf Breeze, FL",
+  "Holt, FL",
+  "Baker, FL"
+ ],
+ "footer_text": "Mobile RV repair in Milton, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "9:00 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

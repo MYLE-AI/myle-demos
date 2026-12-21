@@ -1,0 +1,114 @@
+{
+ "type": "rv-repair",
+ "logo_sub": "RV Repair & Body Shop",
+ "slug": "american-rv-technology",
+ "name": "American RV Technology",
+ "initials": "AR",
+ "city": "North Port, FL",
+ "tel": "+19414290298",
+ "phone": "(941) 429-0298",
+ "address": "11155 S Tamiami Trl, North Port, FL 34287",
+ "rating": "4.5",
+ "reviews": "69",
+ "h1": "RV Repair & Bodywork in North Port, FL",
+ "tagline": "4.5 Stars from 69 Google Reviews. Repairs, Bodywork and Insurance Claims.",
+ "blurb": "American RV Technology handles RV repair, fiberglass and paint for North Port and Charlotte County. Fridges, awnings, collision damage and insurance claims.",
+ "stats": [
+  [
+   "4.5★",
+   "Google Rating"
+  ],
+  [
+   "69",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "7:30 AM - 5 PM"
+  ],
+  [
+   "Insurance",
+   "Claims Handled"
+  ]
+ ],
+ "services_intro": "Samantha and Phil explain your RV's features and help you through the insurance claim.",
+ "services": [
+  [
+   "Refrigerators & Appliances",
+   "RV fridges and appliances repaired.",
+   "appliance"
+  ],
+  [
+   "Fiberglass & Clear Coat",
+   "Failing clear coat and fiberglass damage made to look new again.",
+   "exterior"
+  ],
+  [
+   "Collision & Insurance Repairs",
+   "Awnings, mirrors and collision damage repaired, insurance claim handled.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ]
+ ],
+ "about": [
+  "American RV Technology is an RV repair and body shop in North Port, run by Samantha and Phil.",
+  "Customers call it one of the most honest and dependable shops they've dealt with."
+ ],
+ "reviews_intro": "4.5 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "David Galloway",
+   "5",
+   "This is one of the most honest and dependable shops I’ve ever dealt with. Samantha and Phil are very knowledgeable and were a big help in explaining the many features on our RV. I’d give 6 stars if I could!!",
+   ""
+  ],
+  [
+   "Dan McClain",
+   "5",
+   "Had my RV in for some work on the fridge.  Came back perfect.  Shortly thereafter, had brought the RV back to them after a renter hit a telephone pole and ripped off the awning and passenger side mirror.   Samantha was great to work with.  She was commutative and helpful with navigating the insurance claim.  The work was finished promptly and looks better than expected. I highly recommend this company!",
+   ""
+  ],
+  [
+   "Mary Delfico",
+   "5",
+   "Our 4 1/2 year old Super C had some failing clear coat and some fiberglass issues.  They made it look brand new again.   I highly recommend them for all around great work!",
+   ""
+  ]
+ ],
+ "badge": "4.5★ from 69 Google reviews",
+ "areas": [
+  "North Port, FL",
+  "Port Charlotte, FL",
+  "Venice, FL",
+  "Englewood, FL",
+  "Punta Gorda, FL",
+  "Sarasota, FL",
+  "Arcadia, FL",
+  "Rotonda West, FL"
+ ],
+ "footer_text": "Mobile RV repair in North Port, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "7:30 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}
