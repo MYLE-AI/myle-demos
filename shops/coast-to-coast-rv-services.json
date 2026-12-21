@@ -1,0 +1,114 @@
+{
+ "type": "rv-repair",
+ "logo_sub": "RV Repair & Service",
+ "slug": "coast-to-coast-rv-services",
+ "name": "Coast to Coast RV Services",
+ "initials": "CC",
+ "city": "Gibsonton, FL",
+ "tel": "+18135028435",
+ "phone": "(813) 502-8435",
+ "address": "Gibsonton, FL 33534",
+ "rating": "5.0",
+ "reviews": "32",
+ "h1": "RV Repair in Gibsonton, FL",
+ "tagline": "5.0 Stars from 32 Google Reviews. Insurance Work Handled. Pickup Available.",
+ "blurb": "Julio handles RV repair around Tampa Bay, from roofs and hurricane damage to cabinets and custom shelving. He can even tow your trailer from storage to his shop.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "32",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "7 AM - 4 PM"
+  ],
+  [
+   "Pickup",
+   "From Storage"
+  ]
+ ],
+ "services_intro": "Julio keeps you informed, works with your insurance company and makes repairs look factory-made.",
+ "services": [
+  [
+   "Roof Replacement",
+   "Camper and trailer roofs replaced at a fair price.",
+   "roof"
+  ],
+  [
+   "Cabinets & Interior",
+   "Damaged cabinets repaired and custom shelves built to look factory.",
+   "interior"
+  ],
+  [
+   "Storm & Insurance Repairs",
+   "Hurricane damage repaired, with the insurance company handled for you.",
+   "floor"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "Coast to Coast RV Services is Julio's RV repair business in Gibsonton, serving Tampa Bay.",
+  "With a perfect 5.0 rating, customers call him honest and fair, and say his work looks like it came from the factory."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Linda B",
+   "5",
+   "Julio is wonderful! He repaired a bathroom cabinet that was damaged, and I asked him to build shelves in the closet. Everything he did looked like it came from the factory. He is honest, and his prices are very fair. So glad I was fortunate enough to have him work on my RV.",
+   ""
+  ],
+  [
+   "John Gray",
+   "5",
+   "Our RV was damaged in the hurricanes last year. Coast to Coast  repaired our unit in a timely manner, kept me informed all along the way. He worked with the insurance company and we now have it back totally 100% ready to go. I highly recommend their services. Totally honest and reasonable in pricing on the repairs. We are happy campers!!!",
+   ""
+  ],
+  [
+   "Steve Branson",
+   "5",
+   "Julio is very professional and provides quality work at a fair price.  He replace the roof on my small camping trailer and I was very happy with the work and his level of customer service.  It was VERY convenient to have him tow the trailer from the storage in Brandon to his shop in Gibsonton.  I would definitely recommend him!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 32 Google reviews",
+ "areas": [
+  "Gibsonton, FL",
+  "Riverview, FL",
+  "Brandon, FL",
+  "Tampa, FL",
+  "Apollo Beach, FL",
+  "Ruskin, FL",
+  "Valrico, FL",
+  "Sun City Center, FL"
+ ],
+ "footer_text": "Mobile RV repair in Gibsonton, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "7:00 AM - 4:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}
