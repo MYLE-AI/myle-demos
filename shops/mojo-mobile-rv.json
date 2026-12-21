@@ -1,0 +1,117 @@
+{
+ "type": "rv-repair",
+ "slug": "mojo-mobile-rv",
+ "name": "MoJo Mobile RV Service",
+ "initials": "MJ",
+ "city": "Jacksonville, FL",
+ "tel": "+19045977738",
+ "phone": "(904) 597-7738",
+ "address": "Jacksonville, FL 32221",
+ "rating": "4.5",
+ "reviews": "87",
+ "h1": "Mobile RV Repair in Jacksonville, FL",
+ "tagline": "4.5 Stars from 87 Google Reviews. Master Certified Tech. We Come to You.",
+ "blurb": "Mo brings master-certified RV repair to your driveway or campsite around Jacksonville. A/C, floors, seals and urgent fixes handled fast.",
+ "stats": [
+  [
+   "4.5★",
+   "Google Rating"
+  ],
+  [
+   "87",
+   "Google Reviews"
+  ],
+  [
+   "6 Days",
+   "Mon - Sat"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Mo comes to your home or campsite, finds the cause, gets the parts and gets you back up and running.",
+ "services": [
+  [
+   "A/C Repair & Replacement",
+   "Rooftop A/C units diagnosed, repaired or replaced.",
+   "appliance"
+  ],
+  [
+   "Floors & Water Damage",
+   "Tank leaks and soft floors repaired and rebuilt.",
+   "interior"
+  ],
+  [
+   "Seals & Windshields",
+   "Window and windshield seals replaced to stop leaks.",
+   "exterior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "MoJo Mobile RV Service is Mo Bonomo's mobile RV repair business in Jacksonville. Mo is a former master certified RV technician at Camping World.",
+  "Customers say Mo fits them into a busy schedule, communicates well and charges reasonable prices."
+ ],
+ "reviews_intro": "4.5 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Katie Young",
+   "5",
+   "Mo has bailed me out of a few tight spots in the past several months. I own 3 campers and they have had a variety of urgent issues. Mo was able to find the cause, get the parts and get everything back up and running very quickly! I am so grateful for his work ethic, professionalism reasonable prices and expertise!",
+   ""
+  ],
+  [
+   "Heidi White",
+   "5",
+   "We have a class A RV we assumed from my elderly parents. It needed several repairs including a new A/C, rebuilding the bathroom floor after a tank leak and replacing the whole front window shield seal.  Moe’s communication is excellent, his service is great, he is knowledgeable, personable and does amazing work. If you need RV repair at your home I can’t recommend him enough.",
+   ""
+  ],
+  [
+   "Chester Diniro",
+   "5",
+   "Mo is great. He fit me into his busy schedule twice in one week to take care of my issues. Very professional on time great prices recommend to anyone",
+   ""
+  ]
+ ],
+ "badge": "4.5★ from 87 Google reviews",
+ "areas": [
+  "Jacksonville, FL",
+  "Orange Park, FL",
+  "Middleburg, FL",
+  "Fleming Island, FL",
+  "Yulee, FL",
+  "Jacksonville Beach, FL",
+  "Baldwin, FL",
+  "Callahan, FL"
+ ],
+ "footer_text": "Mobile RV repair in Jacksonville, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "9:00 AM - 6:00 PM"
+  ],
+  [
+   "Saturday",
+   "9:00 AM - 3:00 PM"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ]
+}

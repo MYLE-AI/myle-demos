@@ -1,0 +1,117 @@
+{
+ "type": "rv-repair",
+ "slug": "nwf-mobile-rv",
+ "name": "NWF Mobile RV",
+ "initials": "NW",
+ "city": "Milton, FL",
+ "tel": "+18504610458",
+ "phone": "(850) 461-0458",
+ "address": "Milton, FL 32570",
+ "rating": "4.8",
+ "reviews": "90",
+ "h1": "Mobile RV Repair in Milton, FL",
+ "tagline": "4.8 Stars from 90 Google Reviews. Fair Prices. We Come to You.",
+ "blurb": "Eddie brings mobile RV repair to homes and campgrounds around Milton and Northwest Florida. Slides, electrical and A/C fixed fast at fair prices.",
+ "stats": [
+  [
+   "4.8★",
+   "Google Rating"
+  ],
+  [
+   "90",
+   "Google Reviews"
+  ],
+  [
+   "6 Days",
+   "Mon - Sat"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Eddie comes to your house or campsite, squeezes you in when it's urgent and keeps the price fair.",
+ "services": [
+  [
+   "Electrical Diagnostics",
+   "5th wheel and camper electrical problems found and fixed quickly.",
+   "electrical"
+  ],
+  [
+   "A/C Repair",
+   "A/C problems fixed before the heat gets unbearable.",
+   "appliance"
+  ],
+  [
+   "Slide-Out Repair",
+   "Stuck slides fixed on site, often in under an hour.",
+   "exterior"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "NWF Mobile RV is Eddie's mobile RV repair service based in Milton, covering Santa Rosa and Escambia counties.",
+  "With 90 Google reviews, customers say he's knowledgeable, polite and costs much less than they expected."
+ ],
+ "reviews_intro": "4.8 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Anthony Price",
+   "5",
+   "Eddie came to my house in Milton and fixed my RV slide out in less than an hour. This was a life saver. The cost was MUCH less than I anticipated and his quality of work was fantastic. He has my highest recommendation.",
+   ""
+  ],
+  [
+   "Ray Durand",
+   "5",
+   "Eddie was great. He was able to analyze the electrical problem on my 5th wheeler and fix it quickly. I was a little worried that it was going to cost me a lot, but Eddie was very fair with his pricing, he was very knowledgeable, and polite. I was completely satisfied with his service. I would consider using Eddie in a heartbeat if I have any future problems. I give him 5 stars.",
+   ""
+  ],
+  [
+   "Richard Weeks",
+   "5",
+   "10/10 Recomend for any of your RV or camper issues!! Called about an a/c problem, he was able to squeeze me in and come check it out and get it back up and running for me no problem. In a very short time frame before it became unbareable.  He was very reasonable priced also.  Very knowledgeable, helpful, friendly, and 100% a good guy.",
+   ""
+  ]
+ ],
+ "badge": "4.8★ from 90 Google reviews",
+ "areas": [
+  "Milton, FL",
+  "Pace, FL",
+  "Pensacola, FL",
+  "Navarre, FL",
+  "Gulf Breeze, FL",
+  "Cantonment, FL",
+  "Jay, FL",
+  "Crestview, FL"
+ ],
+ "footer_text": "Mobile RV repair in Milton, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "8:00 AM - 5:00 PM"
+  ],
+  [
+   "Saturday",
+   "10:00 AM - 2:00 PM"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ]
+}

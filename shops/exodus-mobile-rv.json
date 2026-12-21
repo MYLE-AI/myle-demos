@@ -1,0 +1,113 @@
+{
+ "type": "rv-repair",
+ "slug": "exodus-mobile-rv",
+ "name": "Exodus Mobile RV Repair",
+ "initials": "EX",
+ "city": "Panama City Beach, FL",
+ "tel": "+13524765237",
+ "phone": "(352) 476-5237",
+ "address": "Panama City Beach, FL 32408",
+ "rating": "5.0",
+ "reviews": "30",
+ "h1": "Mobile RV Repair in Panama City Beach, FL",
+ "tagline": "5.0 Stars from 30 Google Reviews. Full-Timer Approved. We Come to You.",
+ "blurb": "Jared brings mobile RV repair to campgrounds around Panama City Beach. Propane, electrical and everyday RV problems solved at your site.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "30",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "From 6 AM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Jared starts by talking it through on the phone, then gets you on the schedule fast if it needs a visit.",
+ "services": [
+  [
+   "Electrical Repair",
+   "Electrical issues diagnosed and repaired on site.",
+   "electrical"
+  ],
+  [
+   "Propane Systems",
+   "Propane problems traced and fixed so your RV is fully working again.",
+   "interior"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Exodus Mobile RV Repair is Jared's mobile RV service in Panama City Beach, covering Bay County.",
+  "With a perfect 5.0 rating, full-time RVers rank him top notch among the mobile techs they've used."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "A Y",
+   "5",
+   "FANTASTIC!!!  We are full timers and Jared was top notch amongst the mobile techs we’ve used over the years. He was prompt, professional, communicated clearly and was knowledgable.  The absolute BEST! We will be keeping his number for any future issues.  We could not recommend him enough! Thank You!!!",
+   ""
+  ],
+  [
+   "Jim Eckert",
+   "5",
+   "Definitely recommend! Jared tried to work the problem we were having with our RV's propane system over the phone. The fix he recommended didn't work but he was able to get us on the schedule quickly. Jared came out and was able to get the problem solved and get our RV fully functional.",
+   ""
+  ],
+  [
+   "LaRue M",
+   "5",
+   "Can’t say enough good things about Jared. Please reach out to this place for all your RV repair needs. Professional and one of the best people you will ever meet. Very knowledgable and does a great job. If in the PCB or surrounding area call this place first!!",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 30 Google reviews",
+ "areas": [
+  "Panama City Beach, FL",
+  "Panama City, FL",
+  "Lynn Haven, FL",
+  "Callaway, FL",
+  "Laguna Beach, FL",
+  "Inlet Beach, FL",
+  "Southport, FL",
+  "Mexico Beach, FL"
+ ],
+ "footer_text": "Mobile RV repair in Panama City Beach, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "6:00 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}
