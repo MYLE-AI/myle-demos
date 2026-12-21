@@ -1,0 +1,109 @@
+{
+ "type": "rv-repair",
+ "slug": "rv-care-inc",
+ "name": "RV Care, Inc.",
+ "initials": "RC",
+ "city": "Riverview, FL",
+ "tel": "+18133319103",
+ "phone": "(813) 331-9103",
+ "address": "Serving Tampa Bay",
+ "rating": "5.0",
+ "reviews": "60",
+ "h1": "Mobile RV Repair in Tampa Bay",
+ "tagline": "5.0 Stars from 60 Google Reviews. Open 24 Hours. We Come to You.",
+ "blurb": "Hector and the RV Care team bring mobile RV repair and maintenance to Tampa Bay. Plumbing, leaks, insurance repairs and ongoing care for every kind of coach.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "60",
+   "Google Reviews"
+  ],
+  [
+   "24/7",
+   "Open 24 Hours"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Hector shows up on time, keeps you in the loop with your insurance company and stands behind the work.",
+ "services": [
+  [
+   "Ongoing Maintenance",
+   "Repairs and maintenance for your coach, year after year.",
+   "electrical"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Faucets replaced, leaks diagnosed and every connection checked.",
+   "interior"
+  ],
+  [
+   "Insurance Repairs",
+   "Insurance claims handled with updates every step of the way.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "RV Care, Inc. is a mobile RV repair company led by Hector, serving Riverview and the Tampa Bay area.",
+  "With a perfect 5.0 rating across 60 Google reviews, customers say they're on time, honest and stand behind their work."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Emily Clayton",
+   "5",
+   "Hector with RV Care was outstanding! He replaced our kitchen faucet, and diagnosed another leak. He also checked all other connections to confirm they were in working order. He put our minds at ease so we can enjoy the rest of our travels. I highly recommend RV Care. You can feel confident in an honest and professional job well done.",
+   ""
+  ],
+  [
+   "Brian Preth",
+   "5",
+   "Hector was amazing!!!! Top notch !!!!! He was on time for our service call, he never let me hanging, called when he had all the info form the insurance company, and when Hector and Felix showed up on time, both were professional at there work and had everything done within a couple of hours, I would highly recommend them, Again Top notch and professional company.",
+   ""
+  ],
+  [
+   "Aida Thompson",
+   "5",
+   "RV Care has been wonderful to work with. We have used them for repairs and maintenance on our 2009 Tiffin Phaeton for several years. They do quality work and stand behind it.",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 60 Google reviews",
+ "areas": [
+  "Riverview, FL",
+  "Brandon, FL",
+  "Tampa, FL",
+  "Gibsonton, FL",
+  "Apollo Beach, FL",
+  "Ruskin, FL",
+  "Valrico, FL",
+  "Sun City Center, FL"
+ ],
+ "footer_text": "Mobile RV repair in Riverview, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

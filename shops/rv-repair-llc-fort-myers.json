@@ -1,0 +1,107 @@
+{
+ "type": "rv-repair",
+ "slug": "rv-repair-llc-fort-myers",
+ "name": "RV Repair LLC",
+ "initials": "RV",
+ "city": "Fort Myers, FL",
+ "tel": "+12394148518",
+ "phone": "(239) 414-8518",
+ "address": "Serving Southwest Florida",
+ "rating": "4.8",
+ "reviews": "105",
+ "h1": "Mobile RV Repair in Southwest Florida",
+ "tagline": "4.8 Stars from 105 Google Reviews. Same-Day Service. We Come to You.",
+ "blurb": "Kevin and his team bring mobile RV repair to Fort Myers, Cape Coral and Southwest Florida. A/C, refrigerators, furnaces and water heaters serviced at your home.",
+ "stats": [
+  [
+   "4.8★",
+   "Google Rating"
+  ],
+  [
+   "105",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Fri",
+   "8 AM - 5 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Kevin's team shows up on time, keeps you posted by phone, text and email, and often comes out the same day.",
+ "services": [
+  [
+   "Generators",
+   "Generator service from a Cummins-certified technician.",
+   "electrical"
+  ],
+  [
+   "A/C, Fridges & Water Heaters",
+   "A/C systems, refrigerators, furnaces and water heaters repaired at home.",
+   "appliance"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "RV Repair LLC is Kevin Killough's mobile RV repair company in Fort Myers, covering Lee, Charlotte and Collier counties. Kevin is a master certified RV technician.",
+  "With 105 Google reviews, customers say the team communicates well, shows up on time and is the only company they trust with their rig."
+ ],
+ "reviews_intro": "4.8 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Austin Price",
+   "5",
+   "Kevin and his team are incredible. This is the only company I trust to service my Airstream. My refrigerator wasn’t working the day before an 8 week trip and Kevin was able to come out same day! This company cares about their clients and it shows. I travel in confidence knowing that affordable mobile Rv services my coach. Thank you so much!",
+   ""
+  ],
+  [
+   "Sean Stadtlander",
+   "5",
+   "Affordable Mobile RV Repair did an amazing job fixing my travel trailer. The technician (Keith), was professional and performed the AC repair in a very timely manner. I would highly recommend to any RV owner that needs an at-home repair or service in SWFL.",
+   ""
+  ]
+ ],
+ "badge": "4.8★ from 105 Google reviews",
+ "areas": [
+  "Fort Myers, FL",
+  "Cape Coral, FL",
+  "Lehigh Acres, FL",
+  "Estero, FL",
+  "Bonita Springs, FL",
+  "North Fort Myers, FL",
+  "Naples, FL",
+  "Punta Gorda, FL"
+ ],
+ "footer_text": "Mobile RV repair in Fort Myers, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "8:00 AM - 5:00 PM"
+  ],
+  [
+   "Sat - Sun",
+   "Closed"
+  ]
+ ]
+}

@@ -1,5 +1,6 @@
 {
  "type": "rv-repair",
+ "logo_sub": "RV Repair",
  "slug": "tonys-rv-repair",
  "name": "Tony's RV Repair",
  "initials": "TR",
@@ -9,8 +10,8 @@
  "address": "Zolfo Springs, FL 33890",
  "rating": "4.8",
  "reviews": "18",
- "h1": "Mobile RV Repair in Zolfo Springs, FL",
- "tagline": "4.8 Stars from 18 Google Reviews. Honest and On Time. We Come to You.",
+ "h1": "RV Repair in Zolfo Springs, FL",
+ "tagline": "4.8 Stars from 18 Google Reviews. Honest and On Time.",
  "blurb": "Tony brings RV repair to Zolfo Springs, Wauchula and the Heartland. A/C, windows and everyday repairs, with honest options and fair prices.",
  "stats": [
   [
@@ -26,8 +27,8 @@
    "8 AM - 5 PM"
   ],
   [
-   "Mobile",
-   "We Come to You"
+   "Honest",
+   "Fair Prices"
   ]
  ],
  "services_intro": "Tony shows up on time, tells you what's going on and gives you options.",
