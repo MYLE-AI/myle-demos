@@ -1,0 +1,113 @@
+{
+ "type": "rv-repair",
+ "slug": "tonys-rv-repair",
+ "name": "Tony's RV Repair",
+ "initials": "TR",
+ "city": "Zolfo Springs, FL",
+ "tel": "+18634499222",
+ "phone": "(863) 449-9222",
+ "address": "Zolfo Springs, FL 33890",
+ "rating": "4.8",
+ "reviews": "18",
+ "h1": "Mobile RV Repair in Zolfo Springs, FL",
+ "tagline": "4.8 Stars from 18 Google Reviews. Honest and On Time. We Come to You.",
+ "blurb": "Tony brings RV repair to Zolfo Springs, Wauchula and the Heartland. A/C, windows and everyday repairs, with honest options and fair prices.",
+ "stats": [
+  [
+   "4.8★",
+   "Google Rating"
+  ],
+  [
+   "18",
+   "Google Reviews"
+  ],
+  [
+   "Mon - Thu",
+   "8 AM - 5 PM"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Tony shows up on time, tells you what's going on and gives you options.",
+ "services": [
+  [
+   "A/C Repair",
+   "A/C problems fixed, with other solutions offered up front.",
+   "appliance"
+  ],
+  [
+   "Window Replacement",
+   "RV windows replaced and sealed.",
+   "exterior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "Tony's RV Repair is Tony's RV service in Zolfo Springs, covering Hardee and Highlands counties.",
+  "Customers call him honest, trustworthy, very responsive and very reasonable."
+ ],
+ "reviews_intro": "4.8 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "Sherri Shaw",
+   "5",
+   "Best RV repairman I have used!!!  He is so honest and trustworthy!!!  Did an amazing job.  Window replacement. Tony is very reasonable also.  Thank you Tony",
+   ""
+  ],
+  [
+   "Paul Bealer",
+   "5",
+   "Tony was on time and up front he took care of my a/c problem and offered me other solutions. What a great job and I highly recommend his company and will continue to use him for any issues.",
+   ""
+  ],
+  [
+   "Micheal Gagne",
+   "5",
+   "Start off If I could give a 10 I would give a 10 Tony is a great guy honest fair very responsive and always on time and letting you know what’s going on",
+   ""
+  ]
+ ],
+ "badge": "4.8★ from 18 Google reviews",
+ "areas": [
+  "Zolfo Springs, FL",
+  "Wauchula, FL",
+  "Bowling Green, FL",
+  "Arcadia, FL",
+  "Sebring, FL",
+  "Avon Park, FL",
+  "Fort Meade, FL",
+  "Lake Placid, FL"
+ ],
+ "footer_text": "Mobile RV repair in Zolfo Springs, FL.",
+ "hours": [
+  [
+   "Mon - Thu",
+   "8:00 AM - 5:00 PM"
+  ],
+  [
+   "Fri - Sun",
+   "Closed"
+  ]
+ ]
+}

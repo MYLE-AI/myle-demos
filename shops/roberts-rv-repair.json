@@ -1,0 +1,103 @@
+{
+ "type": "rv-repair",
+ "slug": "roberts-rv-repair",
+ "name": "Robert's RV Repair",
+ "initials": "RR",
+ "city": "Citra, FL",
+ "tel": "+13526154741",
+ "phone": "(352) 615-4741",
+ "address": "Citra, FL 32113",
+ "rating": "4.7",
+ "reviews": "15",
+ "h1": "Mobile RV Repair in Citra, FL",
+ "tagline": "4.7 Stars from 15 Google Reviews. Open 24 Hours. We Come to You.",
+ "blurb": "Robert brings mobile RV repair to Citra, Ocala and North Marion County, day or night. Generators, breakdowns and get-you-home fixes that save on towing.",
+ "stats": [
+  [
+   "4.7★",
+   "Google Rating"
+  ],
+  [
+   "15",
+   "Google Reviews"
+  ],
+  [
+   "24/7",
+   "Open 24 Hours"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Robert comes to you, which saves on towing, and calls afterwards to make sure you made it home.",
+ "services": [
+  [
+   "Generator Repair",
+   "Generators that won't start brought back to life, even on a Friday night.",
+   "electrical"
+  ],
+  [
+   "Breakdown & Roadside Fixes",
+   "Stuck on the road? Robert gets you going so you can make it home.",
+   "floor"
+  ],
+  [
+   "Roof Repair & Sealing",
+   "Leaks found and roofs resealed before water does real damage.",
+   "roof"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Slide-Outs & Awnings",
+   "Stuck slides and damaged awnings adjusted and repaired.",
+   "exterior"
+  ]
+ ],
+ "about": [
+  "Robert's RV Repair is Robert's mobile RV repair service in Citra, open 24 hours across Marion and Putnam counties.",
+  "Customers say he's honest, reasonably priced and follows up after the job."
+ ],
+ "reviews_intro": "4.7 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "shannon hobbs",
+   "5",
+   "ROBERT is a great Christain brother, who also is a great mechanic. He gave me a great deal and fixed an impossible situation. Robert got me going so I could make it home. A day after we made it home,  Robert called to check on us and the condition of our RV. I would recomend Robert to work on a space shuttle. If you need a mechanic that comes to you if possible, he's the man.",
+   ""
+  ],
+  [
+   "Cheryl Zimny",
+   "5",
+   "Robert saved us at a when we were boondocking and our generator wouldn’t work. He came out in a Friday night and was able to get our generator running again.",
+   ""
+  ]
+ ],
+ "badge": "4.7★ on Google · Open 24 hours",
+ "areas": [
+  "Citra, FL",
+  "Ocala, FL",
+  "Silver Springs, FL",
+  "Orange Springs, FL",
+  "Fort McCoy, FL",
+  "Reddick, FL",
+  "Anthony, FL",
+  "Salt Springs, FL"
+ ],
+ "footer_text": "Mobile RV repair in Citra, FL.",
+ "hours": [
+  [
+   "Mon - Sun",
+   "Open 24 hours"
+  ]
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "rv-repair",
+ "slug": "rv-tech-on-wheels",
+ "name": "RV Tech on Wheels",
+ "initials": "TW",
+ "city": "Wauchula, FL",
+ "tel": "+17174657827",
+ "phone": "(717) 465-7827",
+ "address": "Wauchula, FL 33873",
+ "rating": "5.0",
+ "reviews": "15",
+ "h1": "Mobile RV Repair in Wauchula, FL",
+ "tagline": "5.0 Stars from 15 Google Reviews. Open Late, 7 Days. We Come to You.",
+ "blurb": "Rocky brings mobile RV repair to campgrounds around Wauchula and the Heartland. Roofs, vents, fans, awnings and slides, seven days a week.",
+ "stats": [
+  [
+   "5.0★",
+   "Google Rating"
+  ],
+  [
+   "15",
+   "Google Reviews"
+  ],
+  [
+   "7 Days",
+   "Open Late"
+  ],
+  [
+   "Mobile",
+   "We Come to You"
+  ]
+ ],
+ "services_intro": "Rocky comes to your campsite, communicates clearly and keeps to the timeline.",
+ "services": [
+  [
+   "Roof Vents & Fans",
+   "Vent caps, Maxxair fans and roof damage repaired, roof inspected.",
+   "roof"
+  ],
+  [
+   "Awnings & Slides",
+   "Awnings replaced and slide questions answered.",
+   "exterior"
+  ],
+  [
+   "Electrical & Batteries",
+   "Shore power, converters, batteries and wiring traced and fixed.",
+   "electrical"
+  ],
+  [
+   "A/C & Appliances",
+   "A/C units, fridges, furnaces and water heaters repaired.",
+   "appliance"
+  ],
+  [
+   "Plumbing & Leaks",
+   "Water pumps, faucets, tanks and leaks repaired.",
+   "interior"
+  ],
+  [
+   "Inspections & Maintenance",
+   "Check-ups and routine maintenance before your next trip.",
+   "floor"
+  ]
+ ],
+ "about": [
+  "RV Tech on Wheels is Rocky's mobile RV repair service, based in Wauchula and open seven days a week.",
+  "With a perfect 5.0 rating, customers give him five stars for communication, timeline and workmanship."
+ ],
+ "reviews_intro": "5.0 stars on Google. Here are a few reviews.",
+ "review_list": [
+  [
+   "John Cady",
+   "5",
+   "I was struggling with finding a mobile rv tech to help me replace my rv awning. Thankfully I came across Rocky with RV Tech on wheels. Communication was 5 stars. Time line was 5 stars. Workmanship was 5 stars. Thank you Rocky for a job well done.",
+   ""
+  ],
+  [
+   "William Bilsing",
+   "5",
+   "Rocky is top notch and very knowledgeable with all systems in your RV.  Very informative and helpful in some questions I had regarding slides and awnings.  Would highly recommend.",
+   ""
+  ]
+ ],
+ "badge": "5.0★ from 15 Google reviews",
+ "areas": [
+  "Wauchula, FL",
+  "Zolfo Springs, FL",
+  "Bowling Green, FL",
+  "Arcadia, FL",
+  "Sebring, FL",
+  "Avon Park, FL",
+  "Fort Meade, FL",
+  "Frostproof, FL"
+ ],
+ "footer_text": "Mobile RV repair in Wauchula, FL.",
+ "hours": [
+  [
+   "Mon - Fri",
+   "10:00 AM - 10:00 PM"
+  ],
+  [
+   "Saturday",
+   "8:00 AM - 5:00 PM"
+  ],
+  [
+   "Sunday",
+   "10:00 AM - 5:00 PM"
+  ]
+ ]
+}
